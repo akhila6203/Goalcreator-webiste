@@ -53,7 +53,7 @@ export default function Footer() {
 
           <div className="min-w-0 lg:px-4">
 
-            <h3 className="mb-6 border-b border-[#e3a03b] pb-3 text-[18px] font-bold text-white">
+            <h3 className="mb-6 border-b border-[#e63e24] pb-3 text-[18px] font-bold text-white">
               Quick Links
             </h3>
 
@@ -63,11 +63,11 @@ export default function Footer() {
                 <a
                   href={url}
                   key={title}
-                  className="flex items-center gap-2 text-[15px] text-gray-300 transition hover:translate-x-1 hover:text-[#f0a23b]"
+                  className="flex items-center gap-2 text-[15px] text-gray-300 transition hover:translate-x-1 hover:text-[#dd3e35]"
                 >
                   <Icon
                     name="chevron_right"
-                    className="text-[18px] text-[#e3a03b]"
+                    className="text-[18px] text-[#ef4629]"
                   />
                   {title}
                 </a>
@@ -81,7 +81,7 @@ export default function Footer() {
 
           <div className="min-w-0 lg:px-6">
 
-            <h3 className="mb-6 border-b border-[#e3a03b] pb-3 text-[18px] font-bold text-white">
+            <h3 className="mb-6 border-b border-[#db452a] pb-3 text-[18px] font-bold text-white">
               Our Products
             </h3>
 
@@ -91,9 +91,9 @@ export default function Footer() {
                 <a
                   href={`/products/${product.slug}`}
                   key={product.slug}
-                  className="group flex items-start gap-3 text-[15px] leading-6 text-gray-300 transition hover:text-[#f0a23b]"
+                  className="group flex items-start gap-3 text-[15px] leading-6 text-gray-300 transition hover:text-[#e23529]"
                 >
-                  <span className="shrink-0 text-[14px] font-bold text-[#e3a03b]">
+                  <span className="shrink-0 text-[14px] font-bold text-[#e73a1c]">
                     {String(index + 1).padStart(2, "0")}.
                   </span>
 
@@ -108,7 +108,7 @@ export default function Footer() {
 
             <a
               href="/products"
-              className="mt-6 inline-flex items-center gap-2 text-[15px] font-bold text-[#f0a23b] transition hover:text-white"
+              className="mt-6 inline-flex items-center gap-2 text-[15px] font-bold text-[#e23513] transition hover:text-white"
             >
               View All Products
               <Icon name="arrow_forward" />
@@ -120,7 +120,7 @@ export default function Footer() {
 
           <div className="min-w-0 lg:pl-5">
 
-            <h3 className="mb-6 border-b border-[#e3a03b] pb-3 text-[18px] font-bold text-white">
+            <h3 className="mb-6 border-b border-[#f02c2c] pb-3 text-[18px] font-bold text-white">
               Contact Us
             </h3>
 
@@ -132,7 +132,7 @@ export default function Footer() {
 
                 <Icon
                   name="location_on"
-                  className="mt-1 shrink-0 text-[21px] text-[#e3a03b]"
+                  className="mt-1 shrink-0 text-[21px] text-[#e8160f]"
                 />
 
                 <span className="break-words text-[15px] leading-6 text-gray-300">
@@ -147,12 +147,12 @@ export default function Footer() {
 
                 <Icon
                   name="call"
-                  className="shrink-0 text-[21px] text-[#e3a03b]"
+                  className="shrink-0 text-[21px] text-[#e31f0d]"
                 />
 
                 <a
                   href="tel:+8615553172851"
-                  className="text-[15px] text-gray-300 transition hover:text-[#f0a23b]"
+                  className="text-[15px] text-gray-300 transition hover:text-[#ee401e]"
                 >
                   {contacts.chinaPhone}
                 </a>
@@ -165,7 +165,7 @@ export default function Footer() {
 
                 <Icon
                   name="location_on"
-                  className="mt-1 shrink-0 text-[21px] text-[#e3a03b]"
+                  className="mt-1 shrink-0 text-[21px] text-[#e62323]"
                 />
 
                 <span className="break-words text-[15px] leading-6 text-gray-300">
@@ -180,12 +180,12 @@ export default function Footer() {
 
                 <Icon
                   name="call"
-                  className="shrink-0 text-[21px] text-[#e3a03b]"
+                  className="shrink-0 text-[21px] text-[#ed4a31]"
                 />
 
                 <a
                   href="tel:+918882203789"
-                  className="text-[15px] text-gray-300 transition hover:text-[#f0a23b]"
+                  className="text-[15px] text-gray-300 transition hover:text-[#eb332a]"
                 >
                   {contacts.indiaPhone}
                 </a>
@@ -198,12 +198,12 @@ export default function Footer() {
 
                 <Icon
                   name="mail"
-                  className="mt-1 shrink-0 text-[21px] text-[#e3a03b]"
+                  className="mt-1 shrink-0 text-[21px] text-[#f62c2c]"
                 />
 
                 <a
                   href={`mailto:${contacts.email}`}
-                  className="break-all text-[15px] leading-6 text-gray-300 transition hover:text-[#f0a23b]"
+                  className="break-all text-[15px] leading-6 text-gray-300 transition hover:text-[#e23a18]"
                 >
                   {contacts.email}
                 </a>
@@ -230,7 +230,7 @@ export default function Footer() {
 
           <a
             href="#top"
-            className="inline-flex items-center gap-2 text-[14px] font-semibold text-gray-300 transition hover:text-[#f0a23b]"
+            className="inline-flex items-center gap-2 text-[14px] font-semibold text-gray-300 transition hover:text-[#ee6452]"
           >
             Back to Top
             <Icon name="arrow_upward" />
