@@ -24,7 +24,7 @@ export default function Footer() {
               <img
                 src="/images/goalcreator-logo.jpg"
                 alt="Goalcreator Logo"
-                className="h-[90px] w-[150px] rounded-md bg-white object-contain p-2"
+                className="h-[200px] w-[260px] rounded-md  bg-white object-contain p-2"
               />
             </a>
 

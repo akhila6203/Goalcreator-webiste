@@ -189,7 +189,7 @@ export default function Home() {
       </section>
 
       {/* ================= PRODUCT RANGE ================= */}
-      <section className="section products-section">
+      {/* <section className="section products-section">
         <div className="wrap">
           <div className="section-heading">
             <span className="eyebrow orange">
@@ -205,7 +205,7 @@ export default function Home() {
             </p>
           </div>
 
-          {/* Only 4 Product Cards */}
+          
           <div className="product-grid">
             {featuredProducts.map((p, i) => (
               <article
@@ -264,7 +264,98 @@ export default function Home() {
             </a>
           </div>
         </div>
-      </section>
+      </section> */}
+
+{/* ================= PRODUCT RANGE ================= */}
+<section className="bg-white py-16 sm:py-20">
+  <div className="mx-auto w-[calc(100%-2rem)] max-w-[1180px] sm:w-[calc(100%-3rem)]">
+
+    {/* SECTION HEADING */}
+    <div className="mb-10 max-w-3xl">
+      <span className="text-sm font-extrabold tracking-[2px] text-[#e31b16]">
+        OUR PRODUCT RANGE
+      </span>
+
+      <h2 className="mt-3 text-3xl font-extrabold leading-tight text-[#30394e] sm:text-4xl">
+        Our production-line range
+      </h2>
+
+      <p className="mt-4 text-base leading-7 text-gray-600">
+        Explore our machinery solutions designed for different disposable
+        hygiene and healthcare product manufacturing requirements.
+      </p>
+    </div>
+
+    {/* PRODUCT CARDS */}
+    <div className="grid grid-cols-1 items-stretch gap-7 sm:grid-cols-2 xl:grid-cols-4">
+
+      {featuredProducts.map((p, i) => (
+        <article
+          key={p.slug}
+          className="group flex h-full min-w-0 flex-col overflow-hidden rounded-xl border border-gray-200 bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+        >
+
+          {/* IMAGE AREA - FIXED HEIGHT */}
+          <a
+            href={`/products/${p.slug}`}
+            className="relative flex h-[210px] w-full shrink-0 items-center justify-center overflow-hidden bg-[#f8f9fb] p-4 sm:h-[220px]"
+          >
+            <img
+              src={p.image}
+              alt={`${p.short} machinery`}
+              loading="lazy"
+              className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
+            />
+
+            <span className="absolute left-3 top-3 rounded-md bg-[#e31b16] px-3 py-1.5 text-xs font-bold text-white">
+              {String(i + 1).padStart(2, "0")}
+            </span>
+          </a>
+
+          {/* CARD CONTENT */}
+          <div className="flex flex-1 flex-col p-5">
+
+            <span className="min-h-[32px] text-[11px] font-extrabold uppercase leading-5 tracking-wider text-[#e31b16]">
+              {p.category}
+            </span>
+
+            <h3 className="mt-2 min-h-[72px] text-lg font-extrabold leading-6 text-[#30394e] transition-colors group-hover:text-[#303f91]">
+              {p.short}
+            </h3>
+
+            <p className="mt-3 line-clamp-3 min-h-[72px] text-sm leading-6 text-gray-600">
+              {p.summary}
+            </p>
+
+            {/* VIEW DETAILS */}
+            <a
+              href={`/products/${p.slug}`}
+              className="mt-auto inline-flex w-fit items-center gap-2 border-b-2 border-[#e31b16] pt-5 pb-1 text-sm font-bold text-[#30394e] transition-colors hover:text-[#e31b16]"
+            >
+              View Details
+              <Icon name="arrow_forward" />
+            </a>
+
+          </div>
+        </article>
+      ))}
+
+    </div>
+
+    {/* VIEW ALL BUTTON */}
+    <div className="mt-10 flex justify-center">
+      <a
+        className="inline-flex min-h-[48px] items-center justify-center gap-3 rounded-lg bg-[#303f91] px-7 py-3 text-sm font-bold text-white transition-colors hover:bg-[#e31b16]"
+        href="/products"
+      >
+        View All Products
+        <Icon name="arrow_forward" />
+      </a>
+    </div>
+
+  </div>
+</section>
+
 
       {/* ================= APPLICATIONS ================= */}
       <section className="section bg-[#f5f6fa]">

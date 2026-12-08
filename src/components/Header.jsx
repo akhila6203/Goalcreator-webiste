@@ -125,23 +125,26 @@ export default function Header() {
                 />
               </button>
 
-              {desktopAboutOpen && (
-                <div className="absolute left-0 top-full z-[250] w-[260px] rounded-xl border border-gray-100 bg-white p-2 shadow-xl">
-                  <a
-                    href="/about"
-                    className="block rounded-lg px-4 py-3 text-[15px] text-gray-700 hover:bg-gray-50 hover:text-[#e31b16]"
-                  >
-                    Company Overview
-                  </a>
-                  <a
-                    href="/chairman"
-                    onClick={closeMobileMenu}
-                    className="flex min-h-[46px] items-center text-[15px] text-gray-700"
-                  >
-                    Chairman & Managing Director
-                  </a>
-                </div>
-              )}
+              
+
+{desktopAboutOpen && (
+  <div className="absolute left-0 top-full z-[250] w-[280px] rounded-xl border border-gray-200 bg-white p-2 shadow-xl">
+    <a
+      href="/about"
+      className="flex min-h-[48px] items-center rounded-lg px-4 text-[14px] font-medium text-gray-700 transition-colors hover:bg-gray-50 hover:text-[#e31b16]"
+    >
+      Company Overview
+    </a>
+
+    <a
+      href="/chairman"
+      className="flex min-h-[48px] items-center rounded-lg px-4 text-[14px] font-medium text-gray-700 transition-colors hover:bg-gray-50 hover:text-[#e31b16]"
+    >
+      Chairman & Managing Director
+    </a>
+  </div>
+)}
+
             </div>
 
             <a href="/global-specialty" className={desktopLink}>
